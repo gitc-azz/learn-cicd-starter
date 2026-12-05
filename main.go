@@ -96,8 +96,8 @@ func main() {
 
 	router.Mount("/v1", v1Router)
 	srv := &http.Server{
-		Addr:    fmt.Sprintf(":%d", portInt),
-		Handler: router,
+		Addr:              fmt.Sprintf(":%d", portInt),
+		Handler:           router,
 		ReadHeaderTimeout: time.Second * 5,
 	}
 
